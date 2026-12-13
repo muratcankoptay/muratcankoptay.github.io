@@ -12,7 +12,7 @@ Birden fazla araz veya organ kaybı bulunan kazazedelerde engel oranları aritme
 
    M_{n} = M_{n-1} + \frac{(100 - M_{n-1}) \times r_{n}}{100}
 
-60 yaş ve üzeri bireylerde ilgili yönetmelik hükümleri uyarınca toplam orana yaş düzeltme payı eklenir.
+65 yaş ve üzeri bireylerde ilgili yönetmelik hükümleri uyarınca toplam orana Balthazard yöntemiyle %10 yaş düzeltme payı eklenir.
 
 Kod Örneği: ``calculateBalthazard``
 -----------------------------------
@@ -30,6 +30,10 @@ Canlı Aktüeryal Hesaplama Araçları ve Uygulama Rehberleri
 
 TRH-2010 bakiye ömür tabloları, kusur dağılımı ve asgari ücret emsal katsayılarıyla entegre çalışan etkileşimli hesaplama modülleri aşağıda yer almaktadır:
 
-* `Trafik Kazası Balthazard Maluliyet ve Tazminat Hesaplama Aracı <https://koptay.av.tr/hesaplama-araclari/trafik-kazasi-maluliyet-hesaplama>`_
+* `Maluliyet (Engellilik) Oranı ve Balthazard Hesaplama Aracı <https://koptay.av.tr/hesaplama-araclari/trafik-kazasi-maluliyet-hesaplama>`_
+* `TRH-2010 Trafik Kazası Tazminatı Hesaplama Aracı <https://koptay.av.tr/hesaplama-araclari/trafik-kazasi-tazminati-hesaplama>`_
+* `İş Kazası Maddi Tazminat ve SGK PSD Mahsup Hesaplama Aracı <https://koptay.av.tr/hesaplama-araclari/tazminat-hesaplama>`_
+* `Araç Değer Kaybı Tazminatı Hesaplama Aracı <https://koptay.av.tr/hesaplama-araclari/arac-deger-kaybi>`_
+* `Araç Mahrumiyet ve İkame Araç Bedeli Hesaplama Aracı <https://koptay.av.tr/hesaplama-araclari/arac-hasar-ikame-arac>`_
 * `Trafik Kazası Bedensel Zarar Tazminatları ve Ek-2 Maluliyet Cetveli (PDF Monografi) <https://koptay.av.tr/yayinlar/trafik-kazasi-bedensel-zarar-ve-maluliyet-2026.pdf>`_
 * `Pert (Tam Hasarlı) Araçlarda Değer Kaybı ve İkame Araç Mahrumiyet Tazminatı Rehberi <https://koptay.av.tr/makale/pert-araclarda-deger-kaybi-mahrumiyet>`_
